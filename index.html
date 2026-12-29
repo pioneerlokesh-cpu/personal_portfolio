@@ -1,0 +1,1212 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Lokesh Gupta - Crypto Technical Research Analyst specialising in cryptocurrency trends, technical analysis, market research and on-chain analytics.">
+
+<title>Lokesh Gupta | Crypto Technical Research Analyst</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #080b16;
+    --surface: #101628;
+    --surface2: #151e34;
+    --text: #f4f7ff;
+    --muted: #9ba8c4;
+    --cyan: #5ee7f5;
+    --violet: #9b7bff;
+    --lime: #c8f56a;
+    --gradient: linear-gradient(110deg,#5ee7f5,#9b7bff 62%,#d28bff);
+    --font: "DM Sans",sans-serif;
+    --display: "Space Grotesk",sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 78% 8%,rgba(111,75,255,.17),transparent 34%),
+        radial-gradient(ellipse at 5% 38%,rgba(37,202,220,.09),transparent 29%),
+        var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    line-height: 1.65;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px,calc(100% - 44px));
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    border-bottom: 1px solid rgba(164,183,230,.16);
+}
+
+nav {
+    height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font: 700 22px var(--display);
+}
+
+.logo span {
+    color: var(--cyan);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.nav-links a:hover {
+    color: var(--cyan);
+}
+
+.nav-btn {
+    border: 1px solid rgba(94,231,245,.45);
+    padding: 10px 17px;
+    border-radius: 8px;
+    color: var(--cyan);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1.18fr .82fr;
+    align-items: center;
+    gap: 48px;
+    padding: 72px 0 82px;
+}
+
+.eyebrow {
+    color: var(--cyan);
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+h1 {
+    font: 700 clamp(42px,6.3vw,76px)/1.04 var(--display);
+    letter-spacing: -4px;
+    margin: 20px 0;
+}
+
+.gradient {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 610px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin: 29px 0;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--gradient);
+    color: #071019;
+}
+
+.btn-secondary {
+    border: 1px solid rgba(164,183,230,.2);
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(94,231,245,.18);
+}
+
+.highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    color: #c2cbe0;
+    font-size: 12px;
+}
+
+.highlights span::before {
+    content: "✦";
+    color: var(--lime);
+    margin-right: 7px;
+}
+
+/* HERO VISUAL */
+
+.visual {
+    position: relative;
+    min-height: 440px;
+    display: grid;
+    place-items: center;
+}
+
+.orb {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle at 32% 28%,
+        rgba(94,231,245,.28),
+        rgba(155,123,255,.12) 45%,
+        transparent 70%
+    );
+    animation: float 7s ease-in-out infinite;
+}
+
+.ring {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border: 1px solid rgba(94,231,245,.25);
+    border-radius: 50%;
+    transform: rotateX(68deg) rotateZ(-24deg);
+    animation: spin 18s linear infinite;
+}
+
+.terminal {
+    position: relative;
+    z-index: 2;
+    width: min(390px,100%);
+    padding: 20px;
+    border: 1px solid rgba(155,123,255,.35);
+    border-radius: 16px;
+    background: linear-gradient(145deg,#151e34,#090e1d);
+    box-shadow: 0 25px 90px rgba(0,0,0,.42);
+    animation: float 6s ease-in-out infinite;
+}
+
+.terminal-header {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 11px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(164,183,230,.16);
+}
+
+.chart-label {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.chart-value {
+    font: 600 27px var(--display);
+}
+
+.chart {
+    width: 100%;
+    height: 130px;
+    margin-top: 15px;
+}
+
+.chart path {
+    fill: none;
+    stroke: url(#lineGrad);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 650;
+    stroke-dashoffset: 650;
+    animation: draw 3s .5s ease forwards;
+}
+
+.terminal-footer {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 88px 0;
+}
+
+.section-title {
+    font: 600 clamp(28px,4vw,42px)/1.15 var(--display);
+    letter-spacing: -1.7px;
+    margin: 12px 0 30px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 600px;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.panel {
+    border: 1px solid rgba(164,183,230,.16);
+    background: linear-gradient(145deg,rgba(20,29,50,.8),rgba(12,18,34,.82));
+    border-radius: 14px;
+    padding: 27px;
+}
+
+.panel h3 {
+    font: 600 19px var(--display);
+    margin-bottom: 12px;
+}
+
+.panel p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.stat {
+    padding: 18px 10px;
+    border: 1px solid rgba(164,183,230,.16);
+    border-radius: 10px;
+}
+
+.stat strong {
+    display: block;
+    font: 600 25px var(--display);
+    color: var(--cyan);
+}
+
+.stat span {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 14px;
+}
+
+.skill {
+    padding: 21px;
+    border: 1px solid rgba(164,183,230,.16);
+    border-radius: 12px;
+    background: rgba(16,22,40,.7);
+    transition: .3s;
+}
+
+.skill:hover {
+    border-color: var(--cyan);
+    transform: translateY(-6px);
+    background: var(--surface2);
+}
+
+.skill-number {
+    color: var(--violet);
+    font: 600 12px var(--display);
+}
+
+.skill h3 {
+    font: 600 16px var(--display);
+    margin: 12px 0 6px;
+}
+
+.skill p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.chip {
+    border: 1px solid rgba(164,183,230,.16);
+    background: #111a2d;
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-size: 11px;
+    color: #cbd5eb;
+}
+
+/* EXPERIENCE */
+
+.timeline {
+    border-left: 1px solid rgba(94,231,245,.35);
+    margin-left: 8px;
+    padding-left: 28px;
+    display: grid;
+    gap: 25px;
+}
+
+.role {
+    position: relative;
+    padding: 23px 25px;
+    border: 1px solid rgba(164,183,230,.16);
+    background: rgba(16,22,40,.65);
+    border-radius: 12px;
+}
+
+.role::before {
+    content: "";
+    position: absolute;
+    left: -35px;
+    top: 28px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 0 5px rgba(94,231,245,.1);
+}
+
+.role h3 {
+    font: 600 18px var(--display);
+}
+
+.company {
+    color: var(--cyan);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.date {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.role ul {
+    color: var(--muted);
+    font-size: 13px;
+    padding-left: 18px;
+    margin-top: 14px;
+}
+
+.role li {
+    margin: 5px 0;
+}
+
+/* PROJECTS */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 16px;
+}
+
+.project {
+    min-height: 220px;
+    padding: 25px;
+    border: 1px solid rgba(164,183,230,.16);
+    border-radius: 14px;
+    background: linear-gradient(140deg,#151e36,#0c1223);
+    transition: .3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: var(--violet);
+}
+
+.project-type {
+    color: var(--lime);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.project h3 {
+    font: 600 20px var(--display);
+    margin: 12px 0 8px;
+}
+
+.project p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.project a {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* PROCESS */
+
+.approach {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+}
+
+.step {
+    padding: 20px;
+    border-top: 1px solid var(--violet);
+    background: rgba(16,22,40,.55);
+}
+
+.step-number {
+    color: var(--cyan);
+    font: 600 13px var(--display);
+}
+
+.step h3 {
+    font: 600 15px var(--display);
+    margin: 13px 0 6px;
+}
+
+.step p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    padding: 55px 25px;
+    border: 1px solid rgba(155,123,255,.32);
+    border-radius: 18px;
+    background: radial-gradient(ellipse at 50% 100%,rgba(111,75,255,.18),transparent 60%),#101628;
+}
+
+.contact h2 {
+    font: 600 clamp(29px,4vw,43px)/1.1 var(--display);
+    margin: 15px 0;
+}
+
+.contact p {
+    color: var(--muted);
+    max-width: 540px;
+    margin: 0 auto 25px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid rgba(164,183,230,.16);
+    padding: 24px 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-13px);
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotateX(68deg) rotateZ(336deg);
+    }
+}
+
+@keyframes draw {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,*::before,*::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .skills {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .approach {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px) {
+    .container {
+        width: calc(100% - 30px);
+    }
+
+    .nav-links a:not(.nav-btn) {
+        display: none;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+
+    .about-grid,
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .skills {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stats {
+        gap: 7px;
+    }
+
+    .stat strong {
+        font-size: 20px;
+    }
+
+    .approach {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<div class="container">
+<nav>
+
+<a href="#home" class="logo">LOKESH<span>.</span></a>
+
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#expertise">Expertise</a>
+<a href="#experience">Experience</a>
+<a href="#work">Projects</a>
+<a href="#contact" class="nav-btn">Let's Connect ↗</a>
+</div>
+
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="container hero" id="home">
+
+<div>
+
+<div class="eyebrow">
+Crypto Markets · Technical Research · Insights
+</div>
+
+<h1>
+Reading the market.<br>
+<span class="gradient">Finding the signal.</span>
+</h1>
+
+<p>
+I'm <strong>Lokesh Gupta</strong>, a Technical Research Analyst
+focused on cryptocurrency trends, market structure and
+research-led insights.
+
+I turn price action, on-chain signals and macro context
+into clear, actionable market intelligence.
+</p>
+
+<div class="buttons">
+<a href="#work" class="btn btn-primary">
+Explore My Work ↗
+</a>
+
+<a href="#contact" class="btn btn-secondary">
+Contact Me
+</a>
+</div>
+
+<div class="highlights">
+<span>Multi-asset market experience</span>
+<span>Technical research</span>
+<span>On-chain analytics</span>
+</div>
+
+</div>
+
+<!-- ANIMATED MARKET VISUAL -->
+
+<div class="visual">
+
+<div class="orb"></div>
+<div class="ring"></div>
+
+<div class="terminal">
+
+<div class="terminal-header">
+<span>MARKET INSIGHT / 01</span>
+<span>● ● ●</span>
+</div>
+
+<div class="chart-label">Research mindset</div>
+
+<div class="chart-value">
+Data → Context → Insight
+</div>
+
+<svg class="chart" viewBox="0 0 340 130">
+
+<defs>
+<linearGradient id="lineGrad">
+<stop stop-color="#5ee7f5"/>
+<stop offset="1" stop-color="#9b7bff"/>
+</linearGradient>
+</defs>
+
+<path d="
+M5 105
+L35 92
+L58 98
+L84 68
+L108 77
+L137 53
+L159 65
+L190 39
+L214 48
+L241 22
+L263 36
+L290 15
+L335 5
+"/>
+
+</svg>
+
+<div class="terminal-footer">
+<span>TECHNICAL ANALYSIS</span>
+<span>DISCIPLINED RESEARCH</span>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="container" id="about">
+
+<div class="eyebrow">ABOUT ME</div>
+
+<h2 class="section-title">
+Research with a <span class="gradient">market-first mindset.</span>
+</h2>
+
+<div class="about-grid">
+
+<div class="panel">
+
+<h3>Who I Am</h3>
+
+<p>
+My work sits at the intersection of technical analysis,
+crypto market research and financial content.
+
+I study market cycles, price behaviour, liquidity and
+broader catalysts to build a well-rounded view of
+digital assets.
+
+I also bring editorial leadership and the ability to
+communicate complex research in a clear,
+reader-friendly way.
+</p>
+
+<div class="chips">
+<span class="chip">Bitcoin</span>
+<span class="chip">Ethereum</span>
+<span class="chip">Altcoins</span>
+<span class="chip">Macro Trends</span>
+</div>
+
+</div>
+
+<div class="panel">
+
+<h3>Professional Overview</h3>
+
+<div class="stats">
+
+<div class="stat">
+<strong>23+</strong>
+<span>Years in markets</span>
+</div>
+
+<div class="stat">
+<strong>5</strong>
+<span>Asset classes</span>
+</div>
+
+<div class="stat">
+<strong>360°</strong>
+<span>Research approach</span>
+</div>
+
+</div>
+
+<p style="margin-top:15px;font-size:11px;">
+Experience figures based on supplied career information.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- EXPERTISE -->
+
+<section class="container" id="expertise">
+
+<div class="eyebrow">CORE CAPABILITIES</div>
+
+<h2 class="section-title">
+What I bring to the <span class="gradient">table.</span>
+</h2>
+
+<p class="section-description">
+A combination of market-reading skills, research tools
+and editorial execution.
+</p>
+
+<div class="skills">
+
+<div class="skill">
+<span class="skill-number">01 / TECHNICAL</span>
+<h3>Price Action & Structure</h3>
+<p>
+Trend identification, market structure,
+breakouts, retests and momentum shifts.
+</p>
+</div>
+
+<div class="skill">
+<span class="skill-number">02 / CHARTING</span>
+<h3>Technical Indicators</h3>
+<p>
+Support and resistance, trendlines,
+RSI, volume analysis and chart patterns.
+</p>
+</div>
+
+<div class="skill">
+<span class="skill-number">03 / ON-CHAIN</span>
+<h3>Blockchain Intelligence</h3>
+<p>
+Wallet activity, exchange flows and
+network metrics as supporting market signals.
+</p>
+</div>
+
+<div class="skill">
+<span class="skill-number">04 / MACRO</span>
+<h3>Cross-Asset Research</h3>
+<p>
+Connecting crypto with equities,
+derivatives, commodities, forex and macro events.
+</p>
+</div>
+
+<div class="skill">
+<span class="skill-number">05 / EDITORIAL</span>
+<h3>Crypto Research & Writing</h3>
+<p>
+Explaining complex developments through
+structured and accessible analysis.
+</p>
+</div>
+
+<div class="skill">
+<span class="skill-number">06 / GROWTH</span>
+<h3>SEO & Content Strategy</h3>
+<p>
+Search intent, topical research,
+E-E-A-T-aware publishing and performance.
+</p>
+</div>
+
+</div>
+
+<div class="chips">
+
+<span class="chip">Google Search Console</span>
+<span class="chip">Google Analytics</span>
+<span class="chip">Ahrefs</span>
+<span class="chip">Google Trends</span>
+<span class="chip">Keyword Planner</span>
+<span class="chip">AnswerThePublic</span>
+<span class="chip">Primary-source Research</span>
+
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="container" id="experience">
+
+<div class="eyebrow">CAREER JOURNEY</div>
+
+<h2 class="section-title">
+Experience built across <span class="gradient">market cycles.</span>
+</h2>
+
+<div class="timeline">
+
+<div class="role">
+
+<h3>Head of Content & Technical Research</h3>
+
+<div class="company">CoinGabbar</div>
+
+<div class="date">July 2022 – Present · Confirm dates</div>
+
+<ul>
+<li>
+Lead crypto content and technical research workflows.
+</li>
+
+<li>
+Research price action, market structure,
+on-chain indicators and macro catalysts.
+</li>
+
+<li>
+Guide editorial quality, SEO strategy
+and research-led content.
+</li>
+
+<li>
+Coordinate content priorities and
+support team execution.
+</li>
+</ul>
+
+</div>
+
+<div class="role">
+
+<h3>Senior Research Analyst</h3>
+
+<div class="company">Equity Pandit Financial Services</div>
+
+<div class="date">Previous role · Verify dates</div>
+
+<ul>
+<li>
+Worked on equity and derivatives research,
+including NSE F&O market analysis.
+</li>
+
+<li>
+Applied technical methods to identify
+market trends and trading opportunities.
+</li>
+</ul>
+
+</div>
+
+<div class="role">
+
+<h3>Research & Market Roles</h3>
+
+<div class="company">
+Money Classic · Saffron Research ·
+Satish Technical & Research · Anand Rathi
+</div>
+
+<div class="date">Earlier career · Verify dates</div>
+
+<ul>
+<li>
+Built experience in financial research,
+equity markets and client relationships.
+</li>
+
+<li>
+Developed a multi-asset foundation
+across equities, derivatives, commodities and forex.
+</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="container" id="work">
+
+<div class="eyebrow">SELECTED WORK</div>
+
+<h2 class="section-title">
+Research that connects <span class="gradient">the dots.</span>
+</h2>
+
+<p class="section-description">
+Selected research and professional work.
+Add direct links to your strongest published examples.
+</p>
+
+<div class="projects">
+
+<div class="project">
+
+<span class="project-type">
+01 / Technical Research
+</span>
+
+<h3>Crypto Market & Price Analysis</h3>
+
+<p>
+Technical breakdowns covering Bitcoin,
+Ethereum and altcoins, with key levels,
+chart structures, momentum and scenarios.
+</p>
+
+<a href="https://www.coingabbar.com/en/crypto-author/lokesh-gupta"
+target="_blank" rel="noopener">
+View Author Portfolio ↗
+</a>
+
+</div>
+
+<div class="project">
+
+<span class="project-type">
+02 / Editorial Leadership
+</span>
+
+<h3>Crypto News & Research Publishing</h3>
+
+<p>
+Research-led coverage of crypto trends,
+ecosystem developments and market-moving events.
+</p>
+
+<a href="https://www.coingabbar.com/"
+target="_blank" rel="noopener">
+Explore CoinGabbar ↗
+</a>
+
+</div>
+
+<div class="project">
+
+<span class="project-type">
+03 / On-chain & Macro
+</span>
+
+<h3>Multi-Signal Market Research</h3>
+
+<p>
+Combining wallet activity, exchange flows,
+network data and macro context to add depth
+to technical market observations.
+</p>
+
+</div>
+
+<div class="project">
+
+<span class="project-type">
+04 / SEO & Strategy
+</span>
+
+<h3>Search-Led Content Systems</h3>
+
+<p>
+Keyword research, content optimisation,
+internal linking and performance review
+using industry-standard SEO tools.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- RESEARCH PROCESS -->
+
+<section class="container">
+
+<div class="eyebrow">MY RESEARCH PROCESS</div>
+
+<h2 class="section-title">
+From raw data to <span class="gradient">clear insight.</span>
+</h2>
+
+<div class="approach">
+
+<div class="step">
+<span class="step-number">01</span>
+<h3>Scan the Market</h3>
+<p>
+Track price behaviour, catalysts,
+liquidity and cross-market signals.
+</p>
+</div>
+
+<div class="step">
+<span class="step-number">02</span>
+<h3>Validate the Thesis</h3>
+<p>
+Use chart structure, indicators
+and on-chain context.
+</p>
+</div>
+
+<div class="step">
+<span class="step-number">03</span>
+<h3>Build the Insight</h3>
+<p>
+Separate evidence from speculation
+and define market scenarios.
+</p>
+</div>
+
+<div class="step">
+<span class="step-number">04</span>
+<h3>Communicate Clearly</h3>
+<p>
+Deliver concise research that
+explains the bigger picture.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="container" id="contact">
+
+<div class="contact">
+
+<div class="eyebrow">OPEN TO THE RIGHT OPPORTUNITY</div>
+
+<h2>
+Let's talk <span class="gradient">markets & ideas.</span>
+</h2>
+
+<p>
+Interested in technical research, crypto market
+analysis or research-led content leadership opportunities?
+I'd be glad to connect.
+</p>
+
+<div class="buttons" style="justify-content:center;">
+
+<a href="mailto:YOUR.EMAIL@example.com"
+class="btn btn-primary">
+Email Me ↗
+</a>
+
+<a href="YOUR-LINKEDIN-URL"
+class="btn btn-secondary">
+LinkedIn Profile
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+© 2026 Lokesh Gupta.
+All Rights Reserved.
+
+</div>
+</footer>
+
+</body>
+</html>
